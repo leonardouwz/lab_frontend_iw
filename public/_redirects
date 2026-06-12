@@ -1,0 +1,6 @@
+# Proxy de mismo origen hacia el API REST (evita CORS en producción).
+# El navegador llama /api/... y Netlify lo reenvía al backend del lado servidor.
+/api/*  https://sisacad-enrollments-backend.vercel.app/restful/:splat  200
+
+# Fallback SPA: cualquier otra ruta (p. ej. /constancia/20250100) sirve index.html.
+/*      /index.html   200

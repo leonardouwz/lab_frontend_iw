@@ -1,0 +1,77 @@
+:root {
+  /* Tema Leonardo: "Esmeralda / Grafito" — moderno y sobrio */
+  --color-primary: #0d9488;
+  --color-primary-dark: #0f766e;
+  --color-accent: #f59e0b;
+  --color-bg: #ecfdf5;
+  --color-surface: #ffffff;
+  --color-text: #0f172a;
+  --color-muted: #64748b;
+  --color-border: #d1d9e0;
+  --color-danger: #dc2626;
+  --color-success: #16a34a;
+  --radius: 16px;
+  --shadow: 0 12px 34px rgba(15, 118, 110, 0.12);
+  --max-width: 1000px;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--color-text);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(900px 500px at 100% -10%, rgba(13, 148, 136, 0.10), transparent 60%),
+    linear-gradient(180deg, #f8fafc 0%, var(--color-bg) 100%);
+}
+
+a {
+  color: var(--color-primary-dark);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  font-family: inherit;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app__main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 3.5rem;
+}
+
+.app__footer {
+  text-align: center;
+  padding: 1.25rem;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  border-top: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.app__footer p {
+  margin: 0;
+}
